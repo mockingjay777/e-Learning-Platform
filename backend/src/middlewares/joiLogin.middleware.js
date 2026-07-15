@@ -1,7 +1,7 @@
 import joi from "@hapi/joi"
 import { asyncHandler } from "../utils/asyncHandler.js"
 
-
+// middleware for login
 
 const authSchema = asyncHandler(async(req,_, next) =>{
 
